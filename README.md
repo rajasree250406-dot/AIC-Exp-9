@@ -75,16 +75,35 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
 
+**PIN DIAGRAM**
+
+<img width="1600" height="874" alt="WhatsApp Image 2026-12-07 at 8 40 24 PM" src="https://github.com/user-attachments/assets/86b2f3c9-2099-4134-9fb5-47bd4d6240bd" />
+
+
+
   **CIRCUIT DIAGRAM**
+
+  <img width="1600" height="921" alt="WhatsApp Image 2026-12-07 at 8 40 24 PM (1)" src="https://github.com/user-attachments/assets/5cb71f8b-d884-49a5-a33f-e0ed41664f29" />
+
+
+<img width="1275" height="1650" alt="ASTABLE CD_page-0001" src="https://github.com/user-attachments/assets/6e372758-43b0-4bd3-950b-bd1b3b56ee26" />
+
 
 
   **MODEL GRAPH:**
 
+  <img width="1219" height="1600" alt="WhatsApp Image 2026-12-07 at 8 40 24 PM (2)" src="https://github.com/user-attachments/assets/3e0150e2-84d7-4e77-9c11-06253a378686" />
+
+
+<img width="1275" height="1650" alt="ASTABLE NE555 OUTPUT_page-0001" src="https://github.com/user-attachments/assets/69664e3b-fd2d-4976-bce8-669bd067891c" />
+
 
   **TABULATION:**
+
+
+  <img width="1275" height="1650" alt="ASTABLE NE555 OUTPUT_page-0001" src="https://github.com/user-attachments/assets/14ddb6ac-df0f-475c-a9dd-a67557afda72" />
+
  
-
-
 
 
 **RESULT:**
