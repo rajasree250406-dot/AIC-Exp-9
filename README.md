@@ -101,7 +101,8 @@ RA=7.2KΩ, RB= 3.6KΩ
   **TABULATION:**
 
 
-  <img width="1275" height="1650" alt="ASTABLE NE555 OUTPUT_page-0001" src="https://github.com/user-attachments/assets/14ddb6ac-df0f-475c-a9dd-a67557afda72" />
+<img width="1599" height="865" alt="WhatsApp Image 2026-12-07 at 8 40 25 PM" src="https://github.com/user-attachments/assets/c4c774a8-fd9b-460e-a68f-7d8c8240f78d" />
+
 
  
 
